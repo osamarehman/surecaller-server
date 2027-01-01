@@ -522,3 +522,7 @@ npm test          # starts a throwaway postgres:17 container with Docker
 
 To test against an existing disposable database instead, set
 `TEST_DATABASE_URL=postgres://...`. The tests wipe its tables.
+
+## Who built this
+
+I'm Usama Rehman, an independent systems and AI engineer. I build custom CRMs, AI phone agents and coded automations, deploy each one on its own server and stay on to run it. If your product needs a backend like this built and kept running, [start a project](https://www.usamarehman.dev/#contact).
